@@ -1,0 +1,6 @@
+{
+  "name": "VECTR",
+  "description": "Game FPS taktis 3D dengan grafik OpenGL ES 3.0 realistis, tiga arena berbeda, kontrol sentuh mulus, dan bot AI cerdas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

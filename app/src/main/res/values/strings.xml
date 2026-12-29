@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">VECTR</string>
+    <string name="game_subtitle">ARENA TAKTIS 3D</string>
+    <string name="action_play">MAIN SEKARANG</string>
+    <string name="action_resume">LANJUTKAN</string>
+    <string name="action_retry">ULANGI</string>
+    <string name="action_menu">MENU UTAMA</string>
+    <string name="action_change_arena">GANTI ARENA</string>
+    <string name="action_fire">TEMBAK</string>
+    <string name="action_reload">ISI ULANG</string>
+    <string name="action_jump">LOMPAT</string>
+    <string name="action_crouch">JONGKOK</string>
+    <string name="action_ads">BIDIK</string>
+    <string name="label_paused">JEDA</string>
+    <string name="label_gameover">GUGUR</string>
+    <string name="label_wave">GELOMBANG</string>
+    <string name="label_score">SKOR</string>
+    <string name="label_kills">ELIMINASI</string>
+    <string name="label_headshots">HEADSHOT</string>
+    <string name="label_accuracy">AKURASI</string>
+    <string name="label_best_score">SKOR TERBAIK</string>
+    <string name="label_best_wave">WAVE TERBAIK</string>
+    <string name="label_sensitivity">Sensitivitas Kamera</string>
+    <string name="label_graphics">Kualitas Grafik</string>
+    <string name="label_auto_fire">Tembak Otomatis</string>
+    <string name="label_aim_assist">Bantu Bidik (Aim Assist)</string>
+    <string name="label_sound">Efek Suara</string>
+    <string name="label_invert_y">Balik Sumbu Y</string>
+    <string name="cd_pause_game">Jeda permainan</string>
+    <string name="cd_reload_weapon">Isi ulang peluru</string>
+    <string name="cd_fire_weapon">Tembak senjata</string>
+    <string name="cd_ads_toggle">Bidik teropong</string>
+    <string name="cd_jump">Lompat</string>
+    <string name="cd_crouch">Jongkok</string>
+    <string name="cd_arena_preview">Pratinjau arena</string>
+</resources>
